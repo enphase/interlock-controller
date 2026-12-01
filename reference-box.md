@@ -12,7 +12,7 @@ Top row:
 - Grey terminal block (1-wide) x as many as needed: these bridge the interlock prev (M12 black) to interlock next (M12 white)
 
 Bottom row:
-- White terminal block (3-wide): GND
+- White terminal block (6-wide): GND
   - All button GNDs (M12 blue) wired here 
 - Blue terminal block (3-wide): +24
 - Purple terminal block (3-wide): +24 RDY
