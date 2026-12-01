@@ -247,12 +247,11 @@ def build_side_cutout_plate() -> cq.Workplane:
 
 
 def build_relay_cutout_plate() -> cq.Workplane:
-    # for a perfect 32x32 mounting pattern
-    cutout_length = CUTOUT_WIDTH - 4 * 2 * 2
+    HOLE_DISTANCE = 32.0  # square mounting hole pattern
 
     plate = build_base_plate(
-        length=cutout_length,
-        width=CUTOUT_WIDTH,
+        length=HOLE_DISTANCE - 4.0 * 2,
+        width=HOLE_DISTANCE + 4.0 * 2,
         cutout_radius=CUTOUT_RADIUS,
         add_cutout_emboss=True,
         version_text=f"{VERSION}",
